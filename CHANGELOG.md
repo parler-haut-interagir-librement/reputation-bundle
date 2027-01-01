@@ -7,6 +7,13 @@ All notable changes to `phil/reputation-bundle` will be documented in this file.
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles. Until the package is launched
 publicly, split to its public repository, this file keeps one "Added" section that describes the current state.
 
+## 0.1.1-alpha - 2027-01-01
+
+### Changed
+
+- The development requirements take `phil/qa-bundle` 0.5, its latest security release, and no earlier one.
+- Refuses `phil/qa-bundle` before 0.5, its latest security release, when installed.
+
 ## 0.1.0-alpha - 2026-12-29
 
 ### Added

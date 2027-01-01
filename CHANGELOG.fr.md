@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=528d9ebbef284595ede60cd5c306a9daf4acd971fbae55886996088a07db10e0 -->
+<!-- phil-dev source-sha256=b7464b359601af3b7d6406c9dc397f61926887dee31fe2dc08e6ec337a056c7f -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -7,6 +7,13 @@ Tous les changements notables de `phil/reputation-bundle` sont consignés dans c
 
 Les mises à jour suivent les principes de [Keep a CHANGELOG](https://keepachangelog.com/). Jusqu'au lancement public du
 paquet, séparé dans son dépôt public, ce fichier garde une seule section « Ajouté » qui décrit l'état actuel.
+
+## 0.1.1-alpha - 2027-01-01
+
+### Modifié
+
+- Les dépendances de développement prennent `phil/qa-bundle` 0.5, sa dernière version de sécurité, et aucune antérieure.
+- Refuse `phil/qa-bundle` avant la 0.5, sa dernière version de sécurité, quand il est installé.
 
 ## 0.1.0-alpha - 2026-12-29
 
